@@ -1,4 +1,4 @@
-Objetivos: 
+**Objetivos**: 
 El objetivo principal del programa que hemos creado es el de poder poner en mano de cualquier persona todo tipo de recetas; útiles para diferentes situaciones, celebraciones o gustos. Este programa está diseñado para que personas de todas las edades puedan descubrir una infinidad de recetas.
 
 Menú de inicio:
